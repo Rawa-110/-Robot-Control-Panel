@@ -48,6 +48,10 @@ Robot_Control_Panel/
 
 ---
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/040893ae-e1fe-42cf-8b49-1e7b92951c7c" />
+
+
+
 # Requirements
 
 Install Python packages:
@@ -128,7 +132,7 @@ Add user login system
 Add real-time robot status
 Author
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/4b4d55be-0767-47be-b8fd-2a53720f8d66" />
+
 
 
 pip install SpeechRecognition
